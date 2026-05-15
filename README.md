@@ -26,15 +26,46 @@ A full-stack asset tracking system built with **FastAPI**, **SQLite**, and **Rea
 
 ### Run with Docker (recommended)
 
+**Step 1 — Clone the repository**
+```bash
+git clone https://github.com/rahulbansod519/smart-inventory.git
+cd smart-inventory
+```
+
+**Step 2 — Make sure Docker Desktop is running**
+
+Download it at [docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/) if you haven't already. Verify it's running:
+```bash
+docker --version
+```
+
+**Step 3 — Build and start all services**
 ```bash
 docker compose up --build
 ```
+> The `--build` flag rebuilds images from scratch. This is needed the first time, or after any code changes.
 
-| Service  | URL                          |
-|----------|------------------------------|
-| Frontend | http://localhost:5173        |
-| Backend  | http://localhost:8000        |
-| API Docs | http://localhost:8000/docs   |
+**Step 4 — Open in your browser**
+
+| Service  | URL                        |
+|----------|----------------------------|
+| Frontend | http://localhost:5173      |
+| Backend  | http://localhost:8000      |
+| API Docs | http://localhost:8000/docs |
+
+**Step 5 — Stop the services**
+```bash
+# Stop (keeps containers)
+docker compose stop
+
+# Stop and remove containers
+docker compose down
+```
+
+**Rebuilding after code changes**
+```bash
+docker compose up --build
+```
 
 ---
 
