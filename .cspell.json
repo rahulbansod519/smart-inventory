@@ -1,0 +1,20 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "sessionmaker",
+    "declarative",
+    "autocommit",
+    "autoflush",
+    "sqlalchemy",
+    "psycopg",
+    "uvicorn",
+    "pydantic",
+    "fastapi"
+  ],
+  "ignorePaths": [
+    ".venv",
+    "node_modules",
+    "*.lock"
+  ]
+}
